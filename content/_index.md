@@ -2,9 +2,11 @@
 title: "Home"
 ---
 
-Hi, I'm **cognitobuoy**. This is my personal knowledge space, where I write
-about my journey through software engineering, systems programming, computer
-science, and technology.
+Hi, I'm **Cyril Acquah**, a software engineer in Accra, Ghana. I work on
+build systems, CI, and the reliability tooling that keeps production systems
+running.
 
-I write mostly to learn: working through an idea in public is the best way I
-know to understand it. More about me is on the [about page](/about/).
+In my spare time I'm building a
+[Game Boy Advance emulator](https://github.com/cognitobuoy/GameBoy-Advance-Emulator)
+in C++, and this site is where I write about it, and about whatever else I'm
+learning in systems programming and computer science. More [about me](/about/).

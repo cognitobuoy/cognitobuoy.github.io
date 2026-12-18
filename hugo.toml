@@ -1,7 +1,7 @@
 baseURL = "https://cognitobuoy.github.io/"
 locale = "en-US"
 disableKinds = ["taxonomy", "term"]
-title = "cognitobuoy"
+title = "Cyril Acquah"
 theme = "buoy"
 enableRobotsTXT = true
 
@@ -24,12 +24,12 @@ enableRobotsTXT = true
   section = ["HTML", "RSS"]
 
 [params]
-  author = "cognitobuoy"
+  author = "Cyril Acquah"
   description = "A personal knowledge space documenting my journey through software engineering, systems programming, computer science, and technology."
   # Social links in the footer. Leave a value empty to hide it.
   github = "cognitobuoy"
-  email = ""
-  linkedin = ""
+  email = "cyril.kofi.acquah@gmail.com"
+  linkedin = "cyrilacquah"
   mastodon = ""
   twitter = ""
 
