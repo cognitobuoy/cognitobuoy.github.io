@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+{{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+{{ $paginator := .Paginate .Pages }}
+{{ partial "post-list.html" $paginator.Pages }}
+{{ if gt $paginator.TotalPages 1 }}
+<nav class="pagination">
+  {{ with $paginator.Prev }}<a href="{{ .URL }}">&larr; Newer</a>{{ end }}
+  {{ with $paginator.Next }}<a href="{{ .URL }}">Older &rarr;</a>{{ end }}
+</nav>
+{{ end }}
+{{ end }}

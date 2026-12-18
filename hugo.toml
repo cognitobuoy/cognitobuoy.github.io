@@ -1,0 +1,44 @@
+baseURL = "https://cognitobuoy.github.io/"
+locale = "en-US"
+disableKinds = ["taxonomy", "term"]
+title = "cognitobuoy"
+theme = "buoy"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 20
+
+[permalinks]
+  [permalinks.page]
+    writing = "/writing/:slug/"
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = false
+  [markup.highlight]
+    noClasses = false   # use CSS classes so code blocks follow light/dark mode
+    lineNos = false
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[params]
+  author = "cognitobuoy"
+  description = "A personal knowledge space documenting my journey through software engineering, systems programming, computer science, and technology."
+  # Social links in the footer. Leave a value empty to hide it.
+  github = "cognitobuoy"
+  email = ""
+  linkedin = ""
+  mastodon = ""
+  twitter = ""
+
+[menus]
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 10
+  [[menus.main]]
+    name = "Writing"
+    pageRef = "/writing"
+    weight = 20

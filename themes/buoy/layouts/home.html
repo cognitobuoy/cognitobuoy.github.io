@@ -1,0 +1,15 @@
+{{ define "main" }}
+<section class="prose intro">
+  {{ .Content }}
+</section>
+{{- $posts := where site.RegularPages "Section" "writing" }}
+{{- with $posts }}
+<section class="recent">
+  <h2 class="section-label">Recent writing</h2>
+  {{ partial "post-list.html" (first 5 .) }}
+  {{- if gt (len .) 5 }}
+  <p class="more"><a href="{{ "/writing/" | relURL }}">All writing &rarr;</a></p>
+  {{- end }}
+</section>
+{{- end }}
+{{ end }}

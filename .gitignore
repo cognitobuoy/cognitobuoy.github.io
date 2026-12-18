@@ -32,3 +32,8 @@ go.work.sum
 # Editor/IDE
 # .idea/
 # .vscode/
+
+# Hugo
+/public/
+/resources/_gen/
+.hugo_build.lock
