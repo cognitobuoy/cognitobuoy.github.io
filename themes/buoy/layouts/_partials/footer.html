@@ -6,6 +6,5 @@
     {{- with site.Params.linkedin }}<a href="https://www.linkedin.com/in/{{ . }}">LinkedIn</a>{{ end }}
     {{- with site.Params.mastodon }}<a rel="me" href="{{ . }}">Mastodon</a>{{ end }}
     {{- with site.Params.twitter }}<a href="https://x.com/{{ . }}">X</a>{{ end }}
-    {{- with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}
   </span>
 </footer>
